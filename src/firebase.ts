@@ -4,12 +4,12 @@ import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyANd4yZT54bSK0AcbItj1bqB7q5x78fOT0",
-  authDomain: "nwitter-reloaded.firebaseapp.com",
-  projectId: "nwitter-reloaded",
-  storageBucket: "nwitter-reloaded.appspot.com",
-  messagingSenderId: "597055701730",
-  appId: "1:597055701730:web:ad1f4784fbb491e2a614bb",
+    apiKey: "AIzaSyAW8kgXBMtNrH1kThXIN6mOX0iHGtS6L0o",
+    authDomain: "mydiary-adc99.firebaseapp.com",
+    projectId: "mydiary-adc99",
+    storageBucket: "mydiary-adc99.appspot.com",
+    messagingSenderId: "451834417927",
+    appId: "1:451834417927:web:10c3566764a085e72ceba2",
 };
 
 const app = initializeApp(firebaseConfig);
